@@ -2,5 +2,6 @@
 
 ## Repository structure
 
-- `data/` contains the CSV and Excel source data files.
+- `RealEstate_Data/` contains the CSV and Excel source data files.
+- `RealEstate_Data/Sales_Contracts/` contains the contract data files.
 - `Real Estate Project.pbix` is the Power BI report.
